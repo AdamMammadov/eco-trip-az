@@ -1,0 +1,93 @@
+@media (max-width: 1024px) {
+  nav {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .tour-card {
+    width: 90%;
+  }
+
+  header h1 {
+    font-size: 2.5rem;
+  }
+
+  header p {
+    font-size: 1rem;
+  }
+
+  .about,
+  .contact form {
+    padding: 15px;
+  }
+}
+
+@media (max-width: 768px) {
+  nav {
+    padding: 10px;
+  }
+
+  nav a {
+    margin-left: 0;
+    margin-bottom: 10px;
+    display: block;
+  }
+
+  header {
+    padding: 60px 15px;
+  }
+
+  header h1 {
+    font-size: 2rem;
+  }
+
+  .tours {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .tour-card {
+    width: 95%;
+  }
+
+  .about {
+    font-size: 0.95rem;
+  }
+
+  .contact input,
+  .contact textarea,
+  .contact button {
+    font-size: 1rem;
+  }
+
+  footer {
+    font-size: 0.9rem;
+    padding: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  header h1 {
+    font-size: 1.6rem;
+  }
+
+  header p {
+    font-size: 0.9rem;
+  }
+
+  nav {
+    font-size: 0.9rem;
+  }
+
+  .tour-card h3 {
+    font-size: 1rem;
+  }
+
+  .tour-card p {
+    font-size: 0.9rem;
+  }
+
+  .about {
+    padding: 10px;
+  }
+}
